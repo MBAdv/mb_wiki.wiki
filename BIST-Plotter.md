@@ -13,14 +13,14 @@ SIS 5 uses a default naming scheme that may be sufficient.
 ## SIS 5
 The BIST menu is accessed through the Installation Parameters (wrench icon).
 
-![SIS 5 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%205.png)
+![SIS 5 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%205%20small.png)
 
 SIS 5 also provides a Continuous Logging option that is generally not necessary for TX and RX Channels, except in severe troubleshooting.
 
 ## SIS 4
 The BIST menu is accessed through the Installation Parameters window.
 
-![SIS 4 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%204.png)
+![SIS 4 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%204%20small.png)
 
 ## SIS 4: TX Channels
 When running BISTs from the menu in SIS 4, the RX Channels test logs individual channel data to the output file; however, the TX Channels information is not logged.
