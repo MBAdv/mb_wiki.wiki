@@ -1,15 +1,23 @@
 # Overview
-The sound speed environment fundamentally impacts the operation of a multibeam system.
+The sound speed environment fundamentally impacts the operation of a multibeam system.  This environment is always changing, and care must be taken to sufficiently capture its variability.   
 
-The sound speed environment is always changing, and care must be taken to sufficiently capture this variability.  Swath artifacts can frequently be tracked back (at least in part, and often in whole) to inadequate sound speed information at the transducer, in the water column, or both.
+Data quality depends directly on acquiring and applying correct sound speed information at the transducer (or the 'surface') and in the water column.  There are no replacements for in situ measurements.
 
 # Transducer
-Sound speed at the transducer face directly affects the beamforming and beamsteering capabilities of every multibeam echosounder.
+Sound speed at the transducer face directly affects the beamforming and beamsteering capabilities of a multibeam echosounder.  Most, if not all, multibeam echosounders require transducer sound speed information to enable transmission or allow acquisition.  **_A fixed value should never be used during normal survey operations._**
 
-Most, if not all, multibeam echosounders require transducer (or 'surface') sound speed information.  This is typically measured directly (e.g., Reson SVP-70 probe) or calculated from temperature and salinity data (e.g., Seabird SBE45 thermosalinograph).
+This is typically measured directly (e.g., Reson SVP-70 probe) or calculated from temperature and salinity data (e.g., Seabird SBE45 thermosalinograph). 
+ The sensor is typically mounted in one of two configurations:
 
-The sensor can be mounted near the transducer to provide near-real-time sound speed at the face or in a flow-through system with an inlet near the transducer.  The flow-through approach may be necessary in some cases (e.g., icebreakers), at the risks of temperature changes between intake and measurement and the associated time lag, depending on layout of the intake system and speed of flow.  Where possible, direct measurement near the transducer face is preferable to capture transients in the upper surface layers.
- 
+1. near the transducer to provide near-real-time sound speed at the face, or
+1. in a flow-through system with an inlet near the transducer.
+
+Where possible, in situ measurement near the transducer face is preferable for quickly and accurately capturing transients in the upper surface layers.  The flow-through approach may be necessary in some cases (e.g., icebreakers), at the risks of temperature changes between intake and measurement and the associated time lag, depending on layout of the intake system and speed of flow.
+
+Increasing insulation and reducing residence times can improve the flow-through measurements.  For instance, mixing in a large-volume sea chest (especially with any outflows nearby) may delay and alter the flow-through measurement to the point that it is no longer applicable for multibeam operations.
+
+In all cases, the intake or sensor must be exposed to the same water flowing over the transducer.  This is generally not a concern with a well-mixed upper layer extending below the hull draft, but becomes important when transmitting and sampling at significantly different depths / hull locations across steep temperature and/or salinity gradients between upper surface layers.
+
 [Add topics for transducer sound speed]
 
 # Profile
