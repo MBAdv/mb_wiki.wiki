@@ -3,7 +3,7 @@ Multibeam assessment tools developed by the MAC include:
 
 1. Swath coverage plotter
 1. Swath accuracy plotter
-1. BIST plotter
+1. [BIST Plotter](https://github.com/MBAdv/mb_wiki/wiki/BIST-Plotter)
 1. File trimmer
 
 These tools are intended to give users the same plotting and reporting tools used by the MAC for routine performance testing (e.g., sea acceptance trials and quality assurance testing).
