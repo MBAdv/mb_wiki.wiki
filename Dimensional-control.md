@@ -3,7 +3,7 @@ Data quality depends directly on correct configuration of linear and angular off
 
 [Add dimensional control topics]
 
-# Survey report recommendations
+# Survey reports
 A single vessel survey report is commonly referenced for the entire service life of a multibeam mapping system.  Keeping this in mind, the costs of a high-quality survey and clear report are small compared to the costs of acquiring and processing reduced-quality data.
 
 The MAC developed a set of [recommendations for mapping vessel survey reports](https://github.com/MBAdv/mb_wiki/blob/main/MAC%20Survey%20Report%20Recommendations%20v1p0.pdf) based on a wide array of experiences interpreting these documents.  A common trend is that even 'good' survey results (meeting the manufacturer's requirements) are often reported with ambiguous, inconsistent, or incorrect axis and sign conventions.  The mapping system reference frame and sensor reference points are sometimes not clearly identified.
