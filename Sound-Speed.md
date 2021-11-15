@@ -1,7 +1,7 @@
 # Overview
-The sound speed environment fundamentally impacts data quality from any acoustic sensor.
+The sound speed environment fundamentally impacts the operation of a multibeam system.
 
-Swath artifacts can frequently be tracked back, at least in part (and often in whole), to inadequate sound speed information at the transducer, in the water column, or both.
+The sound speed environment is always changing, and care must be taken to sufficiently capture this variability.  Swath artifacts can frequently be tracked back (at least in part, and often in whole) to inadequate sound speed information at the transducer, in the water column, or both.
 
 # Transducer
 Sound speed at the transducer face directly affects the beamforming and beamsteering capabilities of every multibeam echosounder.
