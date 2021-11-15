@@ -18,7 +18,7 @@ The following topics have been suggested by partners in academia, government, an
 
 1. Survey operations
 1. Dimensional control
-1. Sound speed
+1. [Sound speed](https://github.com/MBAdv/mb_wiki/wiki/Sound-Speed)
 1. Data processing
 1. [Assessment tools](https://github.com/MBAdv/mb_wiki/wiki/Assessment-Tools)
 1. [GMRT resources](https://www.gmrt.org)
