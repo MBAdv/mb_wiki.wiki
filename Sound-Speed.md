@@ -14,7 +14,7 @@ This is typically measured directly (e.g., Reson SVP-70 probe) or calculated fro
 
 Where possible, in situ measurement near the transducer face is preferable for quickly and accurately capturing transients in the upper surface layers.  The flow-through approach may be necessary in some cases (e.g., icebreakers), at the risks of temperature changes between intake and measurement and the associated time lag, depending on layout of the intake system and speed of flow.
 
-Increasing insulation and reducing residence times can improve the flow-through measurements.  For instance, mixing in a large-volume sea chest (especially with any outflows nearby) may delay and alter the flow-through measurement to the point that it is no longer applicable for multibeam operations.
+Increasing insulation and reducing residence times can improve the flow-through measurements.  Conversely, mixing in a large-volume sea chest (especially with any outflows nearby) may delay and alter the flow-through measurement to the point that it is no longer applicable for multibeam operations.
 
 In all cases, the intake or sensor must be exposed to the same water flowing over the transducer.  This is generally not a concern with a well-mixed upper layer extending below the hull draft, but becomes important when transmitting and sampling at significantly different depths / hull locations across steep temperature and/or salinity gradients between upper surface layers.
 
