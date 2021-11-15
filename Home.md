@@ -1,0 +1,32 @@
+# Multibeam Advisory Committee
+Welcome to the multibeam community wiki, hosted by the Multibeam Advisory Committee!
+
+## Purpose
+This wiki hosts guidance from the [MAC](https://mac.unols.org) and users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
+
+## Assessment Tools
+As a starting point, the wiki provides documentation for [multibeam assessment tools](https://github.com/MBAdv/multibeam_tools_distribution) developed by the MAC.
+
+## Community Development
+How does your system work?  What works well that you can share?  What questions do you have?
+
+This platform is for sharing your procedures, resources, and 'lessons learned' with other mappers.
+
+Troubleshooting steps and feedback from manufacturers are also of interest for solving common issues.
+
+The following topics have been suggested by partners in academia, government, and industry (pages to be created):
+
+1. Survey operations
+1. Dimensional control
+1. Sound speed
+1. Data processing
+1. [Assessment tools](https://github.com/MBAdv/multibeam_tools_distribution)
+1. [GMRT](https://www.gmrt.org) resources
+1. Transit mapping
+1. Troubleshooting
+1. Bug trackers
+
+Users are encouraged to provide feedback to the MAC and contribute to this community resource. 
+
+While the MAC is generally focused on Kongsberg systems installed across the UNOLS fleet, this wiki is open for all multibeam mapping systems.
+
