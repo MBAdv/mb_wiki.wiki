@@ -10,7 +10,7 @@ This is typically measured directly (e.g., Reson SVP-70 probe) or calculated fro
  The sensor is typically mounted in one of two configurations:
 
 1. near the transducer to provide near-real-time sound speed at the face, or
-1. in a flow-through system with an inlet near the transducer.
+1. in a flow-through system with an intake near the transducer.
 
 Where possible, in situ measurement near the transducer face is preferable for quickly and accurately capturing transients in the upper surface layers.  The flow-through approach may be necessary in some cases (e.g., icebreakers), at the risks of temperature changes between intake and measurement and the associated time lag, depending on layout of the intake system and speed of flow.
 
