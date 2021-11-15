@@ -38,8 +38,6 @@ The BIST menu is accessed through the Installation Parameters window.
 
 ![SIS 4 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%204%20small.png)
 
-
-### SIS 4: TX Channels
 When running BISTs from the menu in SIS 4, the RX Channels test logs individual channel data to the output file; however, the TX Channels information is not logged.
 
 (SIS 4 TX Channels collection)[#sis-4-tx-channels-logging) describes how to log TX Channel data to a text file in SIS 4.
