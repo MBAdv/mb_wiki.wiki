@@ -4,7 +4,7 @@ Welcome to the multibeam community wiki, hosted by the Multibeam Advisory Commit
 ## Purpose
 This wiki hosts guidance from the [MAC](https://mac.unols.org) and users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
 
-## Assessment Tools
+## Getting Started
 As a starting point, the wiki provides documentation for [multibeam assessment tools](https://github.com/MBAdv/mb_wiki/wiki/Assessment-Tools) developed by the MAC.
 
 ## Community Development
@@ -28,5 +28,5 @@ The following topics have been suggested by partners in academia, government, an
 
 Users are encouraged to provide feedback to the MAC and contribute to this community resource. 
 
-While the MAC is generally focused on Kongsberg systems installed across the UNOLS fleet, this wiki is open for all multibeam mapping systems.
+While the MAC is generally focused on Kongsberg systems installed across the UNOLS fleet, this wiki is open for all multibeam mapping systems.  It is intended to augment other platforms for sharing best practices across the ocean science community.
 
