@@ -1,4 +1,4 @@
-# Multibeam Advisory Committee
+# Multibeam Community Wiki
 Welcome to the multibeam community wiki, hosted by the Multibeam Advisory Committee!
 
 ## Purpose
