@@ -10,5 +10,4 @@ SIS 5 uses a default naming scheme that may be sufficient.
 
 ## SIS 5
 The BIST menu is accessed through the Installation Parameters (wrench icon).
-
-![Kongsberg SIS 5 BIST menu with wrench icon](https://drive.google.com/file/d/1qcytwOrXzRhHUBOjap_fkbCYI0loTDWt/view?usp=sharing)
+![test](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%205.png)
