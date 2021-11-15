@@ -5,7 +5,7 @@ Welcome to the multibeam community wiki, hosted by the Multibeam Advisory Commit
 This wiki hosts guidance from the [MAC](https://mac.unols.org) and users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
 
 ## Assessment Tools
-As a starting point, the wiki provides documentation for [multibeam assessment tools](https://github.com/MBAdv/multibeam_tools_distribution) developed by the MAC.
+As a starting point, the wiki provides documentation for [multibeam assessment tools](https://github.com/MBAdv/mb_wiki/wiki/Assessment-Tools) developed by the MAC.
 
 ## Community Development
 How does your system work?  What works well that you can share?  What questions do you have?
