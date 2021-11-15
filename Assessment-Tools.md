@@ -6,10 +6,6 @@ Multibeam assessment tools developed by the MAC include:
 1. [BIST Plotter](#bist-plotter)
 1. File trimmer
 
-~~[BIST Plotter](https://github.com/MBAdv/mb_wiki/wiki/BIST-Plotter)~~
-
-
-
 These tools are intended to give users the same plotting and reporting tools used by the MAC for routine performance testing (e.g., sea acceptance trials and quality assurance testing).
 
 The tools are available as standalone Python apps on the [multibeam_tools_distribution](https://github.com/MBAdv/multibeam_tools_distribution) repository. 
@@ -17,13 +13,12 @@ The tools are available as standalone Python apps on the [multibeam_tools_distri
 Currently, only Kongsberg data formats are supported.
 
 
-
-
 # BIST Plotter
 ## TX and RX Channels
 SIS 4 and 5 provide Built-In Self-Test (BIST) options for TX Channels and RX Channels data that can be used as a proxy for hardware health, such as identifying and tracking channels with high impedance (open circuit) or low impedance (short circuit).
 
 These tests can be particularly helpful in troubleshooting the source of impedance anomalies (e.g., high or low values moving with a card that is relocated in the TRU or remaining associated with a particular module / cable).
+
 
 ### Collecting TX and RX Channels BISTs
 These tests can be run individually or with the **Run All BISTs** option.
@@ -43,10 +38,12 @@ The BIST menu is accessed through the Installation Parameters window.
 
 ![SIS 4 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%204%20small.png)
 
+
 ### SIS 4: TX Channels
 When running BISTs from the menu in SIS 4, the RX Channels test logs individual channel data to the output file; however, the TX Channels information is not logged.
 
-This procedure (**page to be created from MAC Google Doc**) describes how to log TX Channel data to a text file in SIS 4.
+(SIS 4 TX Channels collection)[#sis-4-tx-channels-logging) describes how to log TX Channel data to a text file in SIS 4.
+
 
 ### Plotting TX and RX Channels BISTs
 
@@ -80,4 +77,43 @@ Example plots for a single test and history of tests (2014-19) for one system ar
 
 ![TX Channels BIST history plot (2014-19)](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20history%20example%20small.png)
 
-### SIS 4 TX Channels
+
+### SIS 4 TX Channels Logging
+
+**_WARNING: This procedure involves a telnet session into the TRU and, given the potential consequences in that environment, should be performed only by experienced operators of Kongsberg systems.  The procedure below includes exporting the PU Parameters file ahead of the telnet session for restoration if necessary._**
+
+The routine suite of BISTs run at the start of every survey (‘Run All BISTs’) includes the TX Channels test but does not record the results in the output file.  The steps outlined below will run the TX Channels test and record the results to a text file which can be examined with the [BIST Plotter](#bist-plotter) app.
+
+High impedance or low voltage is an indicator of element failure, some of which may be due to manufacturing defects and some of which may result from cycling of the elements through normal use.
+
+1. Ensure TRU is ON
+1. Open SIS, scan for echosounders, and load the appropriate echosounder
+1. Ensure pinging is stopped
+1. Export PU Parameters file
+    1. File 🡪 Export PU Parameters 🡪 Save to ...\sisdata\common\pu_param
+    1. Use a consistent file naming strategy including the date or cruise name
+1. Open the command prompt
+    1. Start 🡪 type ‘cmd’ and hit ENTER 
+1. Type ‘telnet –f TX_channels_BIST_[date in YYYYMMDD].txt [TRU IP address]’ and hit ENTER
+    1. Typical TRU IP addresses:
+        1. EM122 and EM302: 157.237.14.60
+        1. EM710: 157.237.2.71
+1. Type ‘bist’ and hit ENTER
+    1. Note: disregard any interruptions of ‘P40 – update parameter’ and keep typing
+    1. Next: keep track of which test has been requested/completed
+1. Type ‘30’ (i.e., for TX channels slot 1-5) and hit ENTER
+    1. Do not touch any other keys
+    1. Wait for the BIST to finish
+    1. Continue only after the BIST menu pops up
+    1. **Repeat a. through c. during each of the remaining tests**
+    1. **The number of TX Channels tests available in the BIST menu will depend on the number of TX modules**
+    1. **Ensure that all tests are run in order**
+1. Type ‘31’ and hit ENTER (i.e., slot 6-10)
+1. Type ‘32’ and hit ENTER (i.e., slot 11-15)
+1. Type ‘33’ and hit ENTER (i.e., slot 16-20)
+1. Type ‘34’ and hit ENTER (i.e., slot 21-24)
+1. If the BIST menu includes additional TX Channels tests (beyond test number ‘34’ or slot 24), then complete those tests in order, as above, before continuing
+1. Type ‘-1’ and hit ENTER to quit
+1. Close the command prompt or type ‘exit’ and hit ENTER
+1. Move the output text file from C: to a suitable BIST directory (e.g., ...\sisdata\common\bist)
+
