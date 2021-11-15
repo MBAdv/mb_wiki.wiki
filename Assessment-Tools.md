@@ -50,7 +50,7 @@ This procedure (**page to be created from MAC Google Doc**) describes how to log
 
 ### Plotting TX and RX Channels BISTs
 
-The BIST Plotter (http://mac.unols.org/resources/assessment-tools) can be used to evaluate the TX and RX Channels data as well as a history of these files collected previously for a given system.
+The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) can be used to evaluate the TX and RX Channels data as well as a history of these files collected previously for a given system.
 
 Hint: Most features in the MAC Assessment Tools include tooltips; just hover over a button, list, or checkbox to get more information!
 
