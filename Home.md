@@ -21,7 +21,7 @@ The following topics have been suggested by partners in academia, government, an
 1. Sound speed
 1. Data processing
 1. [Assessment tools](https://github.com/MBAdv/mb_wiki/wiki/Assessment-Tools)
-1. [GMRT](https://www.gmrt.org) resources
+1. [GMRT resources](https://www.gmrt.org)
 1. Transit mapping
 1. Troubleshooting
 1. Bug trackers
