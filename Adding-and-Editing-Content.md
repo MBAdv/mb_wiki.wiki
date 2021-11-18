@@ -1,4 +1,4 @@
-# Community / Audience
+# Audience
 The expected audience includes all interested users, new and expert, who have questions or can provide guidance on particular topics.
 
 While the MAC focuses on Kongsberg systems in the UNOLS fleet, the wiki is a platform for sharing multibeam expertise from academia, industry, and government.  It will serve students, technicians, and scientists on ships all over the globe - and benefit from their contributions.
