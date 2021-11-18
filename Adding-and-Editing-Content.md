@@ -26,7 +26,8 @@ Please contact mac-help@unols.org to be added as a collaborator
 1. Add or edit content directly with the GitHub wiki editing features
     1. Check out GitHub's quick guides for [adding or editing wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) and [basic syntax](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to get started
 1. Images require URLs; upload images from your computer to the wiki repository (Code --> Add file) to generate a URL
-1. Remember this is new for many of us and we are excited for your contributions!
+
+Remember this is new for many of us and we are excited for your contributions!
 
 ## Through the MAC
 You don't have to edit the wiki to contribute.  Contact us at mac-help@unols.org with the content you'd like to add or the changes you'd like to see. 
