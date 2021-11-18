@@ -1,5 +1,5 @@
 # Multibeam Community Wiki
-Welcome to the multibeam community wiki, hosted by the Multibeam Advisory Committee!
+Welcome to the Multibeam Community Wiki, hosted by the Multibeam Advisory Committee!
 
 ## Purpose
 This wiki hosts guidance from the [MAC](https://mac.unols.org) and users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
@@ -11,6 +11,8 @@ As a starting point, the wiki provides documentation for [multibeam assessment t
 How does your system work?  What works well that you can share?  What questions do you have?
 
 This platform is for sharing your procedures, resources, and 'lessons learned' with other mappers.
+
+Check out the [How to Contribute](URL to be added) section on adding your expertise to the conversation!
 
 Troubleshooting steps and feedback from manufacturers are also of interest for solving common issues.
 
