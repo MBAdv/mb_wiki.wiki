@@ -1,10 +1,10 @@
 # Overview
 Multibeam assessment tools developed by the MAC include:
 
-1. Swath coverage plotter
-1. Swath accuracy plotter
+1. Swath Coverage Plotter
+1. Swath Accuracy Plotter
 1. [BIST Plotter](#bist-plotter)
-1. File trimmer
+1. [File Trimmer](#file-trimmer)
 
 These tools are intended to give users the same plotting and reporting tools used by the MAC for routine performance testing (e.g., sea acceptance trials and quality assurance testing).
 
@@ -115,3 +115,22 @@ High impedance or low voltage is an indicator of element failure, some of which 
 1. Close the command prompt or type ‘exit’ and hit ENTER
 1. Move the output text file from C: to a suitable BIST directory (e.g., ...\sisdata\common\bist)
 
+# File Trimmer
+## Purpose
+Reducing file sizes and increasing data transfer speeds can be critical for effective remote support and shoreside processing.  The File Trimmer identifies datagram types that are unnecessary for a chosen processing path (limited to Qimera or Caris at present) and writes a new file excluding these datagrams.
+
+Depending on ping rate and datagram types being logged, users operating in deep water (several thousand m) have achieved nearly 90% reductions in file sizes by trimming and zipping files for transfer.
+
+## Warnings
+The File Trimmer has several precautions built in to prevent accidentally writing over the original raw data. These include preventing output to the source location and providing warnings when the original file name must be maintained.  *However, there are always ways to overwrite the original raw data.*
+
+**It is ultimately up to the user to select output file naming schemes and locations that protect the original raw data.**
+
+The user must anticipate whether the remote processing project on shore will ultimately reference the raw data after download from the ship in port.  If so, the project's source file names (typically) must match exactly, as only the file location and not the file name can be updated (e.g., 'Find New File Location' in Qimera).  The File Trimmer can preserve the original file names in order to support this approach, with certain other precautions in place, and assuming the user is protecting the raw data.
+
+## .KMALL conversion
+The File Trimmer currently supports .all (SIS 4) file format only.
+
+SIS 5 users can convert .kmall files to .all with the conversion app provided by Kongsberg, and then run the converted .all files through the File Trimmer for a significant reduction.
+
+Note that, at present, a processing project developed on shore with converted and trimmed *.all* files **cannot** be re-pointed toward the original *.kmall* files.
