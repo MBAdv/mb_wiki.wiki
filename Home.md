@@ -2,15 +2,10 @@ The **Multibeam Community Wiki** hosts guidance from the [MAC](https://mac.unols
 
 This platform is for sharing your configurations, practices, and 'lessons learned' with other mappers.
 
-## Getting started
-As a starting point, the wiki provides documentation for [multibeam assessment tools](https://github.com/MBAdv/mb_wiki/wiki/Assessment-Tools) developed by the [MAC](https://mac.unols.org).  A wide variety of other topics are outlined below for expansion.
-
 ## Multibeam topics
-What works well that you can share?  What topics would you like to see addressed here?
+As a starting point, the wiki provides documentation for [multibeam assessment tools](https://github.com/MBAdv/mb_wiki/wiki/Assessment-Tools) developed by the [MAC](https://mac.unols.org).  
 
-We hope you'll [add your expertise](https://github.com/MBAdv/mb_wiki/wiki/Adding-and-Editing-Content) to the conversation.  Troubleshooting steps and feedback from manufacturers are also of interest for solving common issues.
-
-The following topics have been suggested by partners in academia, government, and industry (pages to be created):
+A wide variety of topics have been suggested by partners in academia, government, and industry:
 
 1. Survey operations
 1. Dimensional control
@@ -21,6 +16,9 @@ The following topics have been suggested by partners in academia, government, an
 1. Transit mapping
 1. Troubleshooting
 1. Bug trackers
+
+## Contributing
+We hope you'll [add your expertise](https://github.com/MBAdv/mb_wiki/wiki/Adding-and-Editing-Content) to the conversation.  Troubleshooting steps and feedback from manufacturers are also of interest for solving common issues.
 
 Users are encouraged to provide feedback to the MAC and contribute to this community resource. 
 
