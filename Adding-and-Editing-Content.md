@@ -18,7 +18,7 @@ Content should:
 
 # Adding and editing content
 ## Through GitHub
-Please contact mac-help@unols.org to be added as a collaborator
+Please [email the MAC](mailto:mac-help@unols.org) to be added as a GitHub collaborator.
 
 1. Review the existing topics to see where your content fits.
 1. Whenever possible, expand on existing topics and add sub-topics to existing pages.
@@ -30,7 +30,7 @@ Please contact mac-help@unols.org to be added as a collaborator
 Remember this is new for many of us and we are excited for your contributions!
 
 ## Through the MAC
-You don't have to edit the wiki to contribute.  Contact us at mac-help@unols.org with the content you'd like to add or the changes you'd like to see. 
+You don't have to edit the wiki to contribute.  [Contact us](mailto:mac-help@unols.org) with the content you'd like to add or the changes you'd like to see. 
 
 # Support
 GitHub has several helpful resources:
@@ -38,4 +38,4 @@ GitHub has several helpful resources:
 1. [Using wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 1. Add others you like!
 
-Reach out any time at mac-help@unols.org with questions or comments.
+[Reach out](mailto:mac-help@unols.org) any time with questions or comments.
