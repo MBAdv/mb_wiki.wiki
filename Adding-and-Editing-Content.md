@@ -1,14 +1,12 @@
 # Audience
-The expected audience includes all interested users, new and expert, who have questions or can provide guidance on particular topics.
+The Multibeam Community Wiki will serve students, technicians, and scientists on ships all over the globe - and benefit from their contributions.
 
-While the MAC focuses on Kongsberg systems in the UNOLS fleet, the wiki is a platform for sharing multibeam expertise from academia, industry, and government.  It will serve students, technicians, and scientists on ships all over the globe - and benefit from their contributions.
-
-Remember that your expertise can be added without Anyone can contributeIf you'd like to contribute to the wiki without 
+While the [MAC](https://mac.unols.org) focuses on Kongsberg systems in the UNOLS fleet, the wiki is a platform for sharing multibeam expertise from across academia, industry, and government.  The knowledge base will evolve to support a broad range of systems and users with 
 
 # Scope
-A few [topics](https://github.com/MBAdv/mb_wiki/wiki#community-development) have been added by the first contributors, highlighting some areas of common interest.
+It is important to consider the scope of the wiki so its content is relevant and easily maintained.  A few [topics](https://github.com/MBAdv/mb_wiki/wiki#community-development) have been added by the first contributors, highlighting some areas of common interest.
 
-It is important to consider the scope of the wiki so its content is relevant and easily maintained.
+The intent is to point users, new and expert, toward the most helpful and up-to-date resources so they can make informed decisions about installation, operation, and processing.  It is not meant to be prescriptive for any particular system or insist on any 'one size fits all' approach.  
 
 Content should:
 1. apply broadly for multibeam operations
@@ -19,7 +17,7 @@ Content should:
 1. respect the expertise of others and differences among platforms
 
 # Adding and editing content
-## Through the wiki
+## Through GitHub
 Please contact mac-help@unols.org to be added as a collaborator
 
 1. Review the existing topics to see where your content fits.
