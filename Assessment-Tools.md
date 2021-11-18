@@ -115,7 +115,11 @@ High impedance or low voltage is an indicator of element failure, some of which 
 1. Close the command prompt or type ‘exit’ and hit ENTER
 1. Move the output text file from C: to a suitable BIST directory (e.g., ...\sisdata\common\bist)
 
+
 # File Trimmer
+
+![MAC Assessment Tools File Trimmer example](https://github.com/MBAdv/mb_wiki/blob/main/File%20trimmer%20example.png)
+
 ## Purpose
 Reducing file sizes and increasing data transfer speeds can be critical for effective remote support and shoreside processing.  The File Trimmer identifies datagram types that are unnecessary for a chosen processing path (limited to Qimera or Caris at present) and writes a new file excluding these datagrams.
 
