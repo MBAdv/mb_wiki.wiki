@@ -4,17 +4,17 @@ The Multibeam Community Wiki will serve students, technicians, and scientists on
 While the [MAC](https://mac.unols.org) focuses on Kongsberg systems in the UNOLS fleet, the wiki is a platform for sharing multibeam expertise from across academia, industry, and government.  The knowledge base will evolve to support a broad range of systems and users with 
 
 # Scope
-It is important to consider the scope of the wiki so its content is relevant and easily maintained.  A few [topics](https://github.com/MBAdv/mb_wiki/wiki#community-development) have been added by the first contributors, highlighting some areas of common interest.
+It is important to consider the scope of the wiki so its content is relevant and easily maintained.  A few [topics](https://github.com/MBAdv/mb_wiki/wiki#multibeam-topics) have been added by the first contributors, highlighting some areas of common interest.
 
 The intent is to point users, new and expert, toward the most helpful and up-to-date resources so they can make informed decisions about installation, operation, and processing.  It is not meant to be prescriptive for any particular system or insist on any 'one size fits all' approach.  
 
 Content should:
-1. apply broadly for multibeam operations
-1. highlight examples of successful use cases
+1. **apply broadly** for multibeam operations
+1. **highlight examples** of successful use cases
     1. show us how you did it!
-1. discuss limitations or caveats of an approach
-1. protect IT security and sensitive information
-1. respect the expertise of others and differences among platforms
+1. **discuss limitations** or caveats of an approach
+1. **protect** IT security and sensitive information
+1. **respect** the expertise of others and differences among programs
 
 # Adding and editing content
 ## Through GitHub
