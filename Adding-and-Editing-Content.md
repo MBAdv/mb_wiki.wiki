@@ -5,7 +5,7 @@ While the MAC focuses on Kongsberg systems in the UNOLS fleet, the wiki is a pla
 
 Remember that your expertise can be added without Anyone can contributeIf you'd like to contribute to the wiki without 
 
-# Topics
+# Scope
 A few [topics](https://github.com/MBAdv/mb_wiki/wiki#community-development) have been added by the first contributors, highlighting some areas of common interest.
 
 It is important to consider the scope of the wiki so its content is relevant and easily maintained.
