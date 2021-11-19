@@ -10,10 +10,17 @@ These tools are intended to give users the same plotting and reporting tools use
 
 The tools are available as standalone Python apps on the [multibeam_tools_distribution](https://github.com/MBAdv/multibeam_tools_distribution) repository. 
 
+**Hint: Most features in the MAC Assessment Tools include tooltips; just hover over a button, list, or checkbox to get more information!**
+
 Currently, only Kongsberg data formats are supported.
 
 
 # BIST Plotter
+The BIST plotter currently supports three types of testing:
+1. [TX Channels](#tx-and-rx-channels)
+1. [RX Channels](#tx-and-rx-channels)
+1. [RX Noise Level](#rx-noise-level)
+
 ## TX and RX Channels
 SIS 4 and 5 provide Built-In Self-Test (BIST) options for TX Channels and RX Channels data that can be used as a proxy for hardware health, such as identifying and tracking channels with high impedance (open circuit) or low impedance (short circuit).
 
@@ -21,60 +28,94 @@ These tests can be particularly helpful in troubleshooting the source of impedan
 
 
 ### Collecting TX and RX Channels BISTs
-These tests can be run individually or with the **Run All BISTs** option.
-When collecting files intended for the BIST Plotter, make sure to **Clear** any previous BISTs prior to running the tests and then **Save** the results to text files with a logical naming scheme, such as _YYYYMMDD_BIST_Vessel_EM999_TestType.txt_.
+The BIST menu is accessed through the Installation Parameters.
 
-SIS 5 uses a default naming scheme that may be sufficient.
+1. BISTs can be run individually or with the **Run All BISTs** option.
+1. When collecting BISTs for plotting, make sure to **Clear** any previous BISTs beforehand.
+1. **Save** the results to text files with a logical naming scheme, such as _YYYYMMDD_hhmm_BIST_Vessel_EM999_TestType.txt_.
+
 
 #### SIS 5
-The BIST menu is accessed through the Installation Parameters (wrench icon).
+SIS 5 also provides a Continuous Logging option that is generally not necessary for TX and RX Channels, except in severe troubleshooting.  (This option is particularly useful for [RX Noise](#rx-noise) logging.)
 
 ![SIS 5 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%205%20small.png)
 
-SIS 5 also provides a Continuous Logging option that is generally not necessary for TX and RX Channels, except in severe troubleshooting.
 
 #### SIS 4
-The BIST menu is accessed through the Installation Parameters window.
+Note that SIS 4 does not log TX Channels in the BIST text output.  (SIS 4 TX Channels collection)[#sis-4-tx-channels-logging) describes how to log SIS 4 TX Channel data to a text file for plotting.
 
 ![SIS 4 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%204%20small.png)
 
-When running BISTs from the menu in SIS 4, the RX Channels test logs individual channel data to the output file; however, the TX Channels information is not logged.
 
-(SIS 4 TX Channels collection)[#sis-4-tx-channels-logging) describes how to log TX Channel data to a text file in SIS 4.
+## Plotting BISTs
 
-
-### Plotting TX and RX Channels BISTs
-
-The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) can be used to evaluate the TX and RX Channels data as well as a history of these files collected previously for a given system.
+The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) is used to plot individual TX and RX Channels BISTs as well as histories (e.g., from batches of BISTs stored in sisdata\common\bist or similar).
 
 Hint: Most features in the MAC Assessment Tools include tooltips; just hover over a button, list, or checkbox to get more information!
 
 1. Select Files
-Under the Files tab, use the Add Files or Add Directory buttons to load BIST text files.  (The Add Directory option will include subdirectories if this option is checked.)
+    1. Under the Files tab, use the **Add Files** or **Add Directory** buttons to load BIST text files
+    1. The **Add Directory** option will include subdirectories if this option is checked
+    1. The Activity Log will show which BIST types are detected in each file
+    1. Non-BIST text files (e.g., PU Parameters) will be ignored
 
-2. Select Test Type
-    1. Under the Plot tab, select the test type:
+1. Select **Test Type**
+    1. Under the **Plot** tab, select the test type:
         1. TX Channels
         1. RX Channels
-        1. RX Noise
+        1. RX Noise Level
+            1. See [RX Noise test parameters](#rx-noise-level) for plotting against speed, azimuth, or user-defined parameters
 
-    2. Click Select BISTs to automatically review the test types available in all files and highlight those including the desired test type
-        1. If no files include the selected test type, then no files will be highlighted and the Activity Log will note that no files are available for this selection
+    1. Click **Select BISTs** to automatically review the test types available in all files and highlight those including the desired test type
+        1. The Activity Log will 
+        1. If none of the loaded files include the selected test type, then no files will be highlighted and the Activity Log will note that no files are available for this BIST type
+        1. Test files can be manually selected or de-selected as needed
 
-3. Update Parameters
-Check the EM model and serial number; at present, the vessel and cruise ID are not used for TX and RX Channels plotting.
+1. Update Parameters
+    1. Check the EM model and serial number under **System Information** and update as needed
+    1. Some BIST formats may not include this information, and will need to be manually entered
+    1. Vessel name and cruise are not logged in BISTs and are not used for BIST plotting
 
-4. Plot and Save
-    1. Choose the output saving location with Select Output Dir., if desired
-    1. Plot Selected
+1. Plot and Save
+    1. Choose the output directory with **Select Output Dir.**, if desired
+    1. Click **Plot Selected**
+
+1. Please [contact us](mailto:mac-help@unols.org) with BISTs that do not parse or plot correctly
+
+## RX Noise Level
+RX Noise Level BISTs can be used to track noise trends across a variety of parameters.
+
+Typically, the [speed](#rx-noise-vs-speed) and [azimuth](#rx-noise-vs-azimuth) (relative to prevailing swell) are of primary interest to help mappers select lower-noise survey speeds and directions for a given vessel in a particular sea state.  [Other parameters](#rx-noise-vs-other-parameters) can be used for plotting, such as propeller RPM or pitch to identify cavitation noise perceived by the echosounder.
+
+Routinely monitoring noise trends can help to identify sources, such as high amplitudes correlating with particular machinery or elements.
+
+This is also especially helpful for establishing noise levels **before and after** shipyard periods to:
+
+1. verify no damage to the echosounder
+1. detect new sources of interference
+1. track the flow-noise impacts of biofouling and hull cleaning
+
+### RX Noise vs. speed
+How to collect and plot RX noise vs. speed data
+
+### RX Noise vs. azimuth
+How to collect and plot RX noise vs. azimuth data
+
+### RX Noise vs. other parameters
+How to collect and plot RX noise vs. other parameters
+
 
 ### Examples
+#### TX and RX Channels
 Example plots for a single test and history of tests (2014-19) for one system are shown below. These plots illustrate increasing numbers of element failures over time, despite consistent average impedance trends for the ‘good’ elements. (This TX array was replaced after 11 years in service.)
 
 ![TX Channels BIST plot with numerous failed elements](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20example%20small.png)
 
 ![TX Channels BIST history plot (2014-19)](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20history%20example%20small.png)
 
+
+#### RX Noise
+RX Noise Level examples
 
 ### SIS 4 TX Channels Logging
 
@@ -114,6 +155,9 @@ High impedance or low voltage is an indicator of element failure, some of which 
 1. Type ‘-1’ and hit ENTER to quit
 1. Close the command prompt or type ‘exit’ and hit ENTER
 1. Move the output text file from C: to a suitable BIST directory (e.g., ...\sisdata\common\bist)
+
+
+
 
 
 # File Trimmer
