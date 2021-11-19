@@ -28,8 +28,6 @@ SIS 4 | SIS 5
 :-------------------------:|:-------------------------:
 ![](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%204%20small.png) | ![](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%205%20small.png)
 
-
-
 Be aware of certain features / limitations for [SIS 4](#sis-4) and [SIS 5](#sis-5) and consult each test section for recommendations on acquisition.
 
 1. BISTs can be run individually or with the **Run All BISTs** option.
@@ -92,6 +90,7 @@ TX Channels and RX Channels data can be used as **proxies** for hardware health,
 
 These tests can be particularly helpful in troubleshooting the source of impedance anomalies (e.g., high or low values moving with a card that is relocated in the TRU or remaining associated with a particular module / cable).
 
+### Collecting TX Channels
 Note that TX Channels tests have been observed to fail in 'shallow' water (e.g., in port).  In this case, the test should be repeated in 'deep' water (e.g., >500 m).
 
 Example TX Channels plots for a single test and history of tests (2014-19) for one system are shown below. These plots illustrate increasing numbers of element failures over time, despite consistent average impedance trends for the ‘good’ elements. (This TX array was replaced after 11 years in service.)
@@ -99,8 +98,6 @@ Example TX Channels plots for a single test and history of tests (2014-19) for o
 TX Channels BIST | TX Channels history
 :-------------------------:|:-------------------------:
 ![](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20example%20small.png) | ![](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20history%20example%20small.png)
-
-
 
 
 ## RX Noise Level
@@ -116,10 +113,12 @@ This is also especially helpful for establishing noise levels **before and after
 1. detect new sources of interference
 1. track the flow-noise impacts of biofouling and hull cleaning
 
-### RX Noise vs. speed
-How to collect and plot RX noise vs. speed data
+See RX Noise logging instructions for [SIS 4](#sis-4-rx-noise-logging) and [SIS 5](#sis-5-rx-noise-logging).
 
-Examples of EM122 and EM712 speed-noise data showing different susceptibilities of each system to machinery and flow noise.  In this case, the mapper might choose to cap survey speeds at 10 kt to avoid a 10+ dB increase in noise levels perceived by the EM122.
+### RX Noise vs. speed
+Plotting RX Noise levels versus speed can provide baseline (drifting, or dead in water) noise levels and the subsequent impacts of machinery and flow noise.
+
+EM122 and EM712 speed-noise data below illustrate different susceptibilities of each system to machinery and flow noise.  In this case, the mapper might choose to cap survey speeds at 10 kt to avoid a 10+ dB increase in noise levels perceived by the EM122.
 
 EM122 RX noise level vs. speed | EM710 RX noise level vs. speed
 :-------------------------:|:-------------------------:
@@ -127,10 +126,48 @@ EM122 RX noise level vs. speed | EM710 RX noise level vs. speed
 
 
 ### RX Noise vs. azimuth
-How to collect and plot RX noise vs. azimuth data
+Plotting RX Noise levels versus azimuth (relative to prevailing swell) can illustrate hull-specific trends related to swell impact and bubble sweep along the hull.  In these plots, azimuth is the heading of the ship relative to the prevailing swell; 0 = on the bow, 45 = swell on the port bow, 90 = swell on the port side, etc.).
+
+For example, the EM124 azimuth-noise data below were collected on two different ships; the first shows higher noise levels heading into the swell (azimuths 0 and 315, with swell on the bow and starboard bow) and the second shows higher noise levels with swell on the stern (azimuth 180).
+
+[ADD PLOTS]
 
 ### RX Noise vs. other parameters
 How to collect and plot RX noise vs. other parameters
+
+## SIS 4 RX Noise Logging
+### Manual logging
+Any number of BISTs can be run and logged sequentially to a single file.  Make sure to **Clear** all previous BISTs, then run each test and wait for it to complete before starting the next one.  When finished, click **Save** and include the test speed
+
+### AutoBIST
+The MAC can provide an ‘autoBIST’ Windows script file (originally created by Ashton Flinders) to run 10-20 RX Noise and 10-20 RX Spectrum tests and log the results to a BIST text file; these results can be reviewed in text form and plotted with the BIST Plotter app.  Please [contact the MAC](mailto:mac-help@unols.org) for these scripts.
+
+There is one .wsf file for RX Noise and one .wsf file for RX Spectrum.  These scripts open a command window, telnet into the TRU, request the appropriate BISTS, and log the results to a text file created in the same folder as the .wsf file.  It is imperative that no other keys or buttons are clicked while the autoBIST Windows script files are running, as any interruption will interfere with the telnet session and make the text file unreadable for plotting by the MAC.  The command window can be closed only after ‘Connection to host is lost’ is displayed.
+
+Before running the autoBIST scripts, first open each .wsf file in a text editor and update/ensure the correct IP address for the Kongsberg TRU in line ~29.  There should be a unique set of autoBIST_RXnoise.wsf and autoBIST_RXspectrum.wsf for each Kongsberg EM system on board; these should be maintained on different machines running SIS to reduce opportunity for confusion between echosounders when logging BIST text files.
+
+
+
+After the scripts are updated/confirmed with the TRU IP address(es), follow the steps below for each test:
+
+Secure transmission for all acoustic systems (EM, EK, SBP, ADCP, USBL, DVL, bridge sounder, etc.)
+
+Bring the vessel up to steady-state operation under the conditions of interest for this test (e.g., speed, heading, and machinery lineup); wait for confirmation from the bridge that the vessel is steady
+
+Run the autoBIST_EMXXX_RXnoise.wsf file by double-clicking (just once!)
+
+DO NOT CLICK/PRESS ANY OTHER KEYS OR BUTTONS WHILE AUTOBIST IS RUNNING
+
+The autoBIST script will conduct 10-20 BISTs and log the results to a text file in the same directory
+
+Close the command window only after ‘Connection to host is lost’ is displayed
+
+Repeat steps 3-6 with the autoBIST_EMXXX_RXspectrum.wsf file
+
+Repeat steps 1-7 for next speed, heading, or machinery lineup of interest.
+
+
+## SIS 5 RX Noise Logging
 
 
 ## SIS 4 TX Channels Logging
