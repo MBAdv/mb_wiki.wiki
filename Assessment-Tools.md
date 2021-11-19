@@ -36,7 +36,7 @@ The BIST menu is accessed through the Installation Parameters.
 
 
 #### SIS 5
-SIS 5 also provides a Continuous Logging option that is generally not necessary for TX and RX Channels, except in severe troubleshooting.  (This option is particularly useful for [RX Noise](#rx-noise) logging.)
+SIS 5 also provides a Continuous Logging option that is generally not necessary for TX and RX Channels, except in severe troubleshooting.  (This option is particularly useful for [RX Noise](#rx-noise-level) logging.)
 
 ![SIS 5 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%205%20small.png)
 
