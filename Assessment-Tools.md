@@ -16,35 +16,39 @@ Currently, only Kongsberg data formats are supported.
 
 
 # BIST Plotter
-The BIST plotter currently supports three types of testing:
+The Built-In Self-Test (BIST) plotter currently supports three types of testing:
 1. [TX Channels](#tx-and-rx-channels)
 1. [RX Channels](#tx-and-rx-channels)
 1. [RX Noise Level](#rx-noise-level)
 
-## TX and RX Channels
-SIS 4 and 5 provide Built-In Self-Test (BIST) options for TX Channels and RX Channels data that can be used as a proxy for hardware health, such as identifying and tracking channels with high impedance (open circuit) or low impedance (short circuit).
-
-These tests can be particularly helpful in troubleshooting the source of impedance anomalies (e.g., high or low values moving with a card that is relocated in the TRU or remaining associated with a particular module / cable).
-
-
-### Collecting TX and RX Channels BISTs
+## Collecting BISTs
 The BIST menu is accessed through the Installation Parameters.
 
+SIS 4 | SIS 5
+:-------------------------:|:-------------------------:
+![](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%204%20small.png) | ![](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%205%20small.png)
+
+
+
+Be aware of certain features / limitations for [SIS 4](#sis-4) and [SIS 5](#sis-5) and consult each test section for recommendations on acquisition.
+
 1. BISTs can be run individually or with the **Run All BISTs** option.
+    1. **Run All BISTs** after system startup and prior to survey
 1. When collecting BISTs for plotting, make sure to **Clear** any previous BISTs beforehand.
 1. **Save** the results to text files with a logical naming scheme, such as _YYYYMMDD_hhmm_BIST_Vessel_EM999_TestType.txt_.
+    1.  Tests are usually saved by default in sisdata\common\bist
 
 
-#### SIS 5
-SIS 5 also provides a Continuous Logging option that is generally not necessary for TX and RX Channels, except in severe troubleshooting.  (This option is particularly useful for [RX Noise](#rx-noise-level) logging.)
+### SIS 4
+SIS 4 does not support continuous logging; however, multiple BISTs (clicking the test button for each run) may be saved to a single text file.  For collecting repeat series of RX Noise and RX Spectrum BISTs in SIS 4, please contact the MAC for an AutoBIST script. 
 
-![SIS 5 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%205%20small.png)
+SIS 4 does not log TX Channels in the BIST text output. (SIS 4 TX Channels collection)[#sis-4-tx-channels-logging) describes how to log SIS 4 TX Channel data to a text file for plotting.
 
 
-#### SIS 4
-Note that SIS 4 does not log TX Channels in the BIST text output.  (SIS 4 TX Channels collection)[#sis-4-tx-channels-logging) describes how to log SIS 4 TX Channel data to a text file for plotting.
+### SIS 5
+SIS 5 provides a Continuous Logging option that is particularly useful for [RX Noise](#rx-noise-level) testing; this option is not typically used for TX or RX Channels.  Note that extended continuous logging will progressively slow down the BIST repetition rate and should be ended before the system freezes. 
 
-![SIS 4 BIST menu under Installation Parameters](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20menu%20SIS%204%20small.png)
+SIS 5 logs the last digits of the PU IP address (e.g., '60') as the 'serial number' in the file name.  The plotter will attempt to parse the PU serial number from other fields in the file.  If that fails, the serial number can be manually entered under System Information in the plotter app.
 
 
 ## Plotting BISTs
@@ -82,6 +86,23 @@ Hint: Most features in the MAC Assessment Tools include tooltips; just hover ove
 
 1. Please [contact us](mailto:mac-help@unols.org) with BISTs that do not parse or plot correctly
 
+
+## TX and RX Channels
+TX Channels and RX Channels data can be used as **proxies** for hardware health, such as identifying and tracking channels with high impedance (open circuit) or low impedance (short circuit).
+
+These tests can be particularly helpful in troubleshooting the source of impedance anomalies (e.g., high or low values moving with a card that is relocated in the TRU or remaining associated with a particular module / cable).
+
+Note that TX Channels tests have been observed to fail in 'shallow' water (e.g., in port).  In this case, the test should be repeated in 'deep' water (e.g., >500 m).
+
+Example TX Channels plots for a single test and history of tests (2014-19) for one system are shown below. These plots illustrate increasing numbers of element failures over time, despite consistent average impedance trends for the ‘good’ elements. (This TX array was replaced after 11 years in service.)
+
+TX Channels BIST | TX Channels history
+:-------------------------:|:-------------------------:
+![](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20example%20small.png) | ![](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20history%20example%20small.png)
+
+
+
+
 ## RX Noise Level
 RX Noise Level BISTs can be used to track noise trends across a variety of parameters.
 
@@ -98,6 +119,13 @@ This is also especially helpful for establishing noise levels **before and after
 ### RX Noise vs. speed
 How to collect and plot RX noise vs. speed data
 
+Examples of EM122 and EM712 speed-noise data showing different susceptibilities of each system to machinery and flow noise.  In this case, the mapper might choose to cap survey speeds at 10 kt to avoid a 10+ dB increase in noise levels perceived by the EM122.
+
+EM122 RX noise level vs. speed | EM710 RX noise level vs. speed
+:-------------------------:|:-------------------------:
+![](https://github.com/MBAdv/mb_wiki/blob/main/EM122%20RX%20noise%20vs%20speed%20example%20small.png)  |  ![](https://github.com/MBAdv/mb_wiki/blob/main/EM710%20RX%20noise%20vs%20speed%20example%20small.png)
+
+
 ### RX Noise vs. azimuth
 How to collect and plot RX noise vs. azimuth data
 
@@ -105,19 +133,7 @@ How to collect and plot RX noise vs. azimuth data
 How to collect and plot RX noise vs. other parameters
 
 
-### Examples
-#### TX and RX Channels
-Example plots for a single test and history of tests (2014-19) for one system are shown below. These plots illustrate increasing numbers of element failures over time, despite consistent average impedance trends for the ‘good’ elements. (This TX array was replaced after 11 years in service.)
-
-![TX Channels BIST plot with numerous failed elements](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20example%20small.png)
-
-![TX Channels BIST history plot (2014-19)](https://github.com/MBAdv/mb_wiki/blob/main/BIST%20TX%20Channels%20history%20example%20small.png)
-
-
-#### RX Noise
-RX Noise Level examples
-
-### SIS 4 TX Channels Logging
+## SIS 4 TX Channels Logging
 
 **_WARNING: This procedure involves a telnet session into the TRU and, given the potential consequences in that environment, should be performed only by experienced operators of Kongsberg systems.  The procedure below includes exporting the PU Parameters file ahead of the telnet session for restoration if necessary._**
 
