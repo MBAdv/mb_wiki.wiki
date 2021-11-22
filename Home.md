@@ -7,7 +7,7 @@ As a starting point, the wiki provides documentation for [multibeam assessment t
 
 A wide variety of topics have been suggested by partners in academia, government, and industry:
 
-1. Dimensional control
+1. [Dimensional control](#https://github.com/MBAdv/mb_wiki/wiki/Dimensional-control)
 1. Calibration
 1. [Sound speed](https://github.com/MBAdv/mb_wiki/wiki/Sound-Speed)
 1. Survey operations
