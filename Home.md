@@ -13,7 +13,7 @@ Please [contact us](mailto:mac-help@unols.org) to request a topic or [contribute
 1. [Dimensional control](https://github.com/MBAdv/mb_wiki/wiki/Dimensional-control)
 1. [Calibration](https://github.com/MBAdv/mb_wiki/wiki/Calibration-(Patch-Test))
 1. [Sound speed](https://github.com/MBAdv/mb_wiki/wiki/Sound-Speed)
-1. [Survey operations](https://github.com/MBAdv/mb_wiki/wiki/Survey-Operations)
+1. [Data acquisition](https://github.com/MBAdv/mb_wiki/wiki/Data-Acquisition)
 1. Data processing
 1. Performance testing
 1. [Assessment tools](https://github.com/MBAdv/mb_wiki/wiki/Assessment-Tools)
