@@ -1,6 +1,10 @@
-The **Multibeam Community Wiki** hosts resources from the [MAC](https://mac.unols.org) and expertise from users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
+## Welcome
+The **Multibeam Community Wiki** hosts resources from the [MAC](https://mac.unols.org) and guidance from users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
 
 This platform is for sharing your configurations, practices, and 'lessons learned' with other mappers.
+
+## Contributing
+We hope you'll [add your expertise](https://github.com/MBAdv/mb_wiki/wiki/Adding-and-Editing-Content) to the conversation and provide [feedback to the MAC](mailto:mac-help@unols.org).
 
 ## Multibeam topics
 A wide variety of topics have been suggested by partners in academia, government, and industry.
@@ -19,10 +23,5 @@ Please [contact us](mailto:mac-help@unols.org) to request a topic or [contribute
 1. Troubleshooting
 1. Bug trackers
 
-## Contributing
-We hope you'll [add your expertise](https://github.com/MBAdv/mb_wiki/wiki/Adding-and-Editing-Content) to the conversation.  Troubleshooting steps and feedback from manufacturers are also of interest for solving common issues.
 
-Users are encouraged to provide [feedback to the MAC](mailto:mac-help@unols.org) and contribute to this community resource. 
-
-While the MAC is generally focused on Kongsberg systems installed across the UNOLS fleet, this wiki is open for all multibeam mapping systems.  It is intended to augment other platforms for sharing best practices across the ocean science community.
 
