@@ -1,11 +1,11 @@
-The **Multibeam Community Wiki** hosts guidance from the [MAC](https://mac.unols.org) and users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
+The **Multibeam Community Wiki** hosts resources from the [MAC](https://mac.unols.org) and expertise from users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
 
 This platform is for sharing your configurations, practices, and 'lessons learned' with other mappers.
 
 ## Multibeam topics
-As a starting point, the wiki provides documentation for [multibeam assessment tools](https://github.com/MBAdv/mb_wiki/wiki/Assessment-Tools) developed by the [MAC](https://mac.unols.org).  
+A wide variety of topics have been suggested by partners in academia, government, and industry.
 
-A wide variety of topics have been suggested by partners in academia, government, and industry:
+Please [contact us](mailto:mac-help@unols.org) to request a topic or [contribute directly](#contributing).
 
 1. [Dimensional control](https://github.com/MBAdv/mb_wiki/wiki/Dimensional-control)
 1. Calibration
