@@ -1,4 +1,3 @@
-## Welcome
 The **Multibeam Community Wiki** hosts resources from the [MAC](https://mac.unols.org) and guidance from users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
 
 This platform is for sharing your configurations, practices, and 'lessons learned' with other mappers.
