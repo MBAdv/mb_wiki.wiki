@@ -8,7 +8,7 @@ We hope you'll [add your expertise](https://github.com/MBAdv/mb_wiki/wiki/Adding
 ## Multibeam topics
 A wide variety of topics have been suggested by partners in academia, government, and industry.
 
-Please [contact us](mailto:mac-help@unols.org) to request a topic or [contribute directly](#contributing).
+Please [contact us](mailto:mac-help@unols.org) to request a topic or [contribute directly](https://github.com/MBAdv/mb_wiki/wiki/Adding-and-Editing-Content).
 
 1. [Dimensional control](https://github.com/MBAdv/mb_wiki/wiki/Dimensional-control)
 1. Calibration
