@@ -16,6 +16,10 @@ Content should:
 1. **protect** IT security and sensitive information
 1. **respect** the expertise of others and differences among programs
 
+Troubleshooting steps are also of interest for solving common issues.
+
+While the MAC is generally focused on Kongsberg systems installed across the UNOLS fleet, this wiki is open for all multibeam mapping systems.  It is intended to augment other platforms for sharing best practices across the ocean science community.
+
 # Adding and editing content
 ## Through GitHub
 Please [email the MAC](mailto:mac-help@unols.org) to be added as a GitHub collaborator.
