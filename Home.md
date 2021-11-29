@@ -35,3 +35,9 @@ Below are a few helpful resources to find, manage and evaluate data.
 1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging
 1. GMRT Tiler - used to evaluate processed data compared to the GMRT grid before submitting--this helps identify issues with sound velocity, etc. so that you can be sure that what you are submitting is suited for archive. 
 
+### Planning Tools
+1. [NOAA Tides & Currents}(https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels)
+1. [GMRT Map Tool](https://www.gmrt.org/GMRTMapTool/) - helpful for locating/downloading background data for planning maps, Fledermaus visualizations, etc. 
+1. [Coordinate Systems](https://epsg.io/)
+1. [Coordinate Conversion](http://rcn.montana.edu/resources/converter.aspx) - handy for converting between geographic and UTM for single points.
+1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - a library of web map applications for background data products, also available to integrate with ESRI Arc Pro/Online!
