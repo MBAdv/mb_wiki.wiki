@@ -18,7 +18,10 @@ Increasing insulation and reducing residence times can improve the flow-through 
 
 In all cases, the intake or sensor must be exposed to the same water flowing over the transducer.  This is generally not a concern with a well-mixed upper layer extending below the hull draft, but becomes important when transmitting and sampling at significantly different depths / hull locations across steep temperature and/or salinity gradients between upper surface layers.
 
-[Add topics for transducer sound speed]
+## Tips
+Recommend cleaning the probe before deployment--if the probe is not measuring sound velocity accurately, it can have a cascading effect. SIS will reject the probe if the values are out of range (1400-1700m/s). The RESON SVP 70, for example, flatlines at 1350 when the probe is covered in growth! Cleaning is, of course, dependent on logistics and diver availability if the probe is not otherwise accessible. 
+
+[Add additional topics for transducer sound speed]
 
 # Profile
 A profile of the sound speed structure between the transducer and the seafloor is required to compensate for refraction effects ("raytracing") and correctly georeference each bottom detection.  It is often assumed that the profile represents a uniform local structure; however, the oceanographic conditions are always changing and it is not uncommon to observe variability across the swath (e.g., ref work by JHC).
@@ -28,13 +31,24 @@ Profiles are typically collected with XBTs, CTDs, and UCTDs.
 ## XBT
 [XBT topics]
 
+### Tips
+Recommend conducting a simultaneous (or nearly-so!) cast with both XBT and other profiler (e.g. CTD) to compare data--to verify that the data from the XBT matches (gives you confidence) the other, more sophisticated sensor. 
+
 ## CTD
 [CTD topics]
+
+### Tips
+CTDs are typically calibrated once per year. Be sure to keep track of the calibration information! 
 
 ## UCTD
 [UCTD topics]
 
+### Tips
+
 # Management
-[Sound Speed Manager](https://www.hydroffice.org/soundspeed/) is an open-source package used widely to manage sound speed information during acquisition, processing, and reporting.
+[Sound Speed Manager](https://www.hydroffice.org/soundspeed/) is an open-source package used widely to manage sound speed information during acquisition, processing, and reporting. 
+
+## Tips
+This is a very useful tool to collate all profiles from all devices used onboard. Some vessels have only one method of profiling, while others may have several (e.g. XBT and CTD). Being able to bring data into one program helps streamlines the process of editing and transmitting casts to the multibeam. This program also enables you to use synthetic profiles when it is not possible to collect your own. 
 
 
