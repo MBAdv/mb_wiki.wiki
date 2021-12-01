@@ -1,1 +1,1 @@
-This site has moved to [Ocean Mapping Community Wiki](https://github.com/oceanmapping/community/wiki)
+This site has moved to the [Ocean Mapping Community Wiki](https://github.com/oceanmapping/community/wiki)
